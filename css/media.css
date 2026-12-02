@@ -1,0 +1,119 @@
+/* Start Extra Small View */
+@media screen and (min-width:0px)
+{
+    .w-sm-full
+    {
+        width: 100% !important;
+    }
+    .w-sm-85
+    {
+        width: 90% !important;
+    }
+    .pb-sm-80
+    {
+        padding-bottom: 80px;
+    }
+    .h-300
+    {
+        height: 300px !important;
+    }
+    .py-sm-7
+    {
+        padding-block: 10rem !important;
+    }
+    div.game
+    {
+        height: 315px !important;
+        overflow: hidden;
+    }
+    .w-32p
+    {
+        width: 40px;
+    }
+    .h-32p
+    {
+        height: 40px;
+    }
+}
+/* Start Small View */
+@media screen and (min-width:576px)
+{
+    .h-sm-500
+    {
+        height: 500px !important;
+    }
+    .py-sm-7
+    {
+        padding-block: 15rem !important;
+    }
+    div.game
+    {
+        min-height: 500px !important;
+    }
+}
+/* Start Medium View */
+@media screen and (min-width:768px) 
+{
+    .text-md-xl
+    {
+        font-size: var(--extra-large-text-size);
+    }   
+    .w-md-50
+    {
+        width: 50% !important;
+    }
+    .h-md-300
+    {
+        height: 300px !important;
+    }
+    div.game
+    {
+        min-height: 300px !important;
+        overflow: hidden;
+    }
+    .h-md-100
+    {
+        width: 100%;
+    }
+    .p-4-md-half
+    {
+        padding: 32px !important;
+    }
+    .w-64
+    {
+        width: 64px;
+    }
+    .h-64
+    {
+        height: 64px;
+    }
+}
+/* Start Large View */
+@media screen and (min-width:992px)
+{
+    .h-lg-100
+    {
+        height: 100% !important;
+    }  
+    .w-lg-100
+    {
+        width: 100%;
+    }  
+    .w-lg-auto
+    {
+        width: auto !important;
+    }
+    .w-lg-33
+    {
+        width: 33.33% !important;
+    }
+    .h-lg-300
+    {
+        height: 300px !important;
+    }
+    div.game
+    {
+        min-height: 300px;
+        overflow: hidden;
+    }
+}
